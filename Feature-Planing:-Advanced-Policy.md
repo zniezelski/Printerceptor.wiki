@@ -1,8 +1,14 @@
-
+Advanced Policy
+* Own UI
+* Toggle advanced policy
+* Toggle global rename/recreate feature
+* Logging
 
 Policies
-* have priority
+* priority ordering
 * have description
+* can be toggled
+* UI - add/remove/priority
 
 Conditions to match - all conditions must match for policy action to apply
 * Printer name - by name or regex
